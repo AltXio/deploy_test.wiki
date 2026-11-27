@@ -7,10 +7,10 @@ Aquí se detalla la arquitectura orientada a objetos implementada en `compras.js
 
 El sistema está dividido en tres clases principales que interactúan entre sí mediante composición:
 
-### 1. Clase `Producto` 🎲 
+### 1. Clase [Producto](https://github.com/AltXio/deploy_test/wiki/Producto) 🎲 
 
-### 2. Clase `Carrito` 🛒
+### 2. Clase [Carrito](https://github.com/AltXio/deploy_test/wiki/Carrito) 🛒
 
-### 3. Clase `Usuario` 👤
+### 3. Clase [Usuario](https://github.com/AltXio/deploy_test/wiki/Usuario) 👤
 
-### ⚙️ Funcionamiento final del archivo
+### 4. [Funcionamiento del archivo](https://github.com/AltXio/deploy_test/wiki/Funcionamiento-del-archivo) ⚙️
